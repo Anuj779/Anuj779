@@ -1,0 +1,24 @@
+{
+  "username": "Anuj779",
+  "name": "Anuj",
+  "fullName": "Anuj Ozare",
+  "role": "Python developer · AI & machine learning",
+  "location": "India",
+  "photo": "avatar.jpg",
+  "crop": [87, 148, 136],
+  "silhouette": [[0,136],[0,131],[35,122],[40,106],[29,96],[25,77],[29,70],[18,51],[21,39],[33,32],[37,23],[60,18],[67,10],[80,13],[108,34],[116,48],[104,89],[92,105],[92,121],[136,136]],
+  "about": [
+    ["2026-12-16","Build a GitHub profile from contribution squares"],
+    ["2026-10-04","Start Clausewise to review student contracts"],
+    ["2026-04-28","Create VoteMitra for multilingual election guidance"],
+    ["2025-05-29","Join GitHub as @Anuj779"]
+  ],
+  "stack": ["Python","PyTorch","TensorFlow","scikit-learn","NumPy","Pandas","OpenCV","Jupyter","MySQL","SQLite","Git","GitHub","Colab","Linux","Kaggle","VS Code"],
+  "projects": [
+    {"name":"FieldProject","url":"https://github.com/Anuj779/FieldProject","description":"Clausewise flags risky terms in student contracts and exports a PDF report.","language":"Python","tags":["AI","Firebase"]},
+    {"name":"inferanotes","url":"https://github.com/Anuj779/inferanotes","description":"Turn YouTube videos into study notes you can revisit after class.","language":"JavaScript","tags":["Video","Education"]},
+    {"name":"votemitra","url":"https://github.com/Anuj779/votemitra","description":"Ask questions about Indian elections in your own language.","language":"JavaScript","tags":["AI","Civic tech"]},
+    {"name":"VanMitra-GIS","url":"https://github.com/Anuj779/VanMitra-GIS","description":"Track Forest Rights Act implementation with geographic data and maps.","language":"JavaScript","tags":["GIS","Mapping"]}
+  ],
+  "links":{"GitHub":"https://github.com/Anuj779","LinkedIn":"https://linkedin.com/in/anuj-ozare-38b579369","Email":"mailto:anujozare79@gmail.com"}
+}
